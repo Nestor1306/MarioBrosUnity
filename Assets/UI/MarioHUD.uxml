@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="root" class="root">
+
+        <ui:VisualElement name="menuScreen" class="menu-screen">
+            <ui:VisualElement class="main-panel">
+                <ui:Button name="closeAppButton" text="X" class="close-app-button" />
+
+                <ui:Label text="Tarea Unity" class="game-title" />
+
+                <ui:VisualElement class="menu-card">
+                    <ui:VisualElement class="button-column">
+                        <ui:Button name="playButton" text="Jugar" class="menu-button" />
+                        <ui:Button name="helpButton" text="Ayuda" class="menu-button" />
+                        <ui:Button name="creditsButton" text="Créditos" class="menu-button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:Label name="nameLabel" text="Tu Nombre (A01234567)" class="footer-name" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="gameScreen" class="game-screen hidden">
+            <ui:Button name="backToMenuButton" text="Regresar" class="back-menu-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="helpScreen" class="overlay hidden">
+            <ui:VisualElement class="modal">
+                <ui:Button name="closeHelpButton" text="X" class="close-button" />
+                <ui:Label text="Ayuda rápida" class="modal-title" />
+                <ui:Label name="helpTextLabel" text="Texto de ayuda" class="modal-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="creditsScreen" class="overlay hidden">
+            <ui:VisualElement class="modal">
+                <ui:Button name="closeCreditsButton" text="X" class="close-button" />
+                <ui:Label text="Créditos" class="modal-title" />
+                <ui:ScrollView name="creditsScroll" class="credits-scroll">
+                    <ui:Label name="creditsLabel" text="Créditos..." class="credits-text" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
